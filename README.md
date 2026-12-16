@@ -45,14 +45,10 @@ and dates, education, awards, certification names), make the same change in
 If the change touches the name, title, focus, tagline, the three card metrics or
 the current role, run `npm run og:update`.
 
-**Add LinkedIn:** append to `DATA.contact.social`:
-
-```ts
-{ name: "LinkedIn", url: "https://www.linkedin.com/in/<handle>/", icon: "linkedin" }
-```
-
-It then appears in the hero, rails, dock, contact section and JSON-LD `sameAs`.
-Add it to the CV's `basics.links` too.
+**Social profiles** live in `DATA.contact.social` (currently LinkedIn). Each one
+appears in the hero, rails, dock, contact section and JSON-LD `sameAs`, and must
+also be in the CV's `basics.links` (check-sync enforces it). `icon` is a key of
+`components/icons`.
 
 **Swap the portrait:** replace `public/profile-{640,960,1280}.{jpg,webp}` (4:5
 crop), keep `DATA.avatar.width`/`height` in step, and run `npm run og:update`.

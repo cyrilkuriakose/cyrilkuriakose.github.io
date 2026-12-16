@@ -62,10 +62,10 @@ export const DATA = {
     // Unspaced on purpose: it feeds tel: and wa.me links. check-sync compares by digits.
     tel: "+919789715715",
     telDisplay: "+91 97897 15715",
-    // Add LinkedIn here once its URL is known, AND to the CV's basics.links
-    // (check-sync fails until both have it):
-    //   { name: "LinkedIn", url: "https://www.linkedin.com/in/<handle>/", icon: "linkedin" },
-    social: [] as readonly SocialLink[],
+    // Also in the CV's basics.links; check-sync fails if the two disagree.
+    social: [
+      { name: "LinkedIn", url: "https://www.linkedin.com/in/cyril-kuriakose-75b86265/", icon: "linkedin" },
+    ] as readonly SocialLink[],
   },
 
   /** The impact strip under the hero, in display order. Also drives the social card. */

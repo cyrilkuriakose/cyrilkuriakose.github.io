@@ -42,4 +42,4 @@ is finished on anything less.
 - SLA compliance is stated as **97%**.
 - Headline: "7+ years in Major Incident Management · 12+ years in IT operations".
 - No "open to work" claim anywhere.
-- The only social profile is LinkedIn; it is not added until the URL is confirmed.
+- The only social profile is LinkedIn (https://www.linkedin.com/in/cyril-kuriakose-75b86265/).
