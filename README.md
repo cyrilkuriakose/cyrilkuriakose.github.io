@@ -53,6 +53,11 @@ also be in the CV's `basics.links` (check-sync enforces it). `icon` is a key of
 **Swap the portrait:** replace `public/profile-{640,960,1280}.{jpg,webp}` (4:5
 crop), keep `DATA.avatar.width`/`height` in step, and run `npm run og:update`.
 
+## History
+
+The build log (owner decisions, problems and fixes, verification) is kept in the
+private CV repo: `cyrilkuriakose/cv`, file `docs/BUILD-LOG-2026-12-16.md`.
+
 ## Deploy
 
 Push to `main`. `.github/workflows/deploy.yml` builds and publishes `out/` to

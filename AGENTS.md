@@ -38,6 +38,9 @@ is finished on anything less.
 
 ## Owner-approved content decisions (2026-12)
 
+Full history and reasoning: `docs/BUILD-LOG-2026-12-16.md` in the private `cyrilkuriakose/cv` repo.
+
+
 - The phone number (+91 97897 15715) is published on purpose, on the site and in the PDF.
 - SLA compliance is stated as **97%**.
 - Headline: "7+ years in Major Incident Management · 12+ years in IT operations".
