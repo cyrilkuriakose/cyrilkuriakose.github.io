@@ -2,23 +2,36 @@ import type { Metadata, Viewport } from "next";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { DATA } from "@/data/resume";
 
-/* Variables are --font-plex-*, never --font-sans/--font-mono: Tailwind 4
+/* Self-hosted static IBM Plex (latin subset, OFL; see app/fonts/OFL-IBM-Plex.txt).
+   Not next/font/google: in CI, Google served font URLs that Turbopack's font
+   loader rejects ("next/font/google queries have exactly one entry"), so the
+   build depended on what one network request happened to return. Local files
+   make every build identical, which the pixel-exact social card also needs.
+
+   Variables are --font-plex-*, never --font-sans/--font-mono: Tailwind 4
    generates those from @theme, and a clash creates a silent self-reference. */
-const plexSans = IBM_Plex_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const plexSans = localFont({
+  src: [
+    { path: "./fonts/plex-sans-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/plex-sans-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/plex-sans-600.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/plex-sans-700.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-plex-sans",
   display: "swap",
 });
 
-const plexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const plexMono = localFont({
+  src: [
+    { path: "./fonts/plex-mono-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/plex-mono-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/plex-mono-600.woff2", weight: "600", style: "normal" },
+  ],
   variable: "--font-plex-mono",
   display: "swap",
 });
