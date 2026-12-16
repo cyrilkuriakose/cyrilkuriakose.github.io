@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A static file, not app/sitemap.ts: a .ts metadata route compiles to a route
+     handler, which output: 'export' rejects. One <url>: the site is one page.
+     Bump <lastmod> by hand when the content changes. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://cyrilkuriakose.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

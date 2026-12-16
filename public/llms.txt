@@ -1,0 +1,50 @@
+# Cyril Kuriakose
+
+> Senior ITIL Specialist at Allegis Group (Bengaluru, India), specialising in Major Incident
+> Management. 7+ years in Major Incident Management and 12+ years in IT operations, spanning
+> Problem Management, Change Management, infrastructure operations and service delivery.
+
+Everything here is also rendered at https://cyrilkuriakose.github.io/ and in the CV at
+https://cyrilkuriakose.github.io/Cyril_Kuriakose_CV.pdf
+
+## Impact
+
+- **15+** P1/P2 incidents led a month
+- **97%** SLA compliance across Major Incident Management
+- **99%** adherence to communication and escalation SLAs
+- Led recovery of a **32.5-hour** Azure Transport Management System outage
+
+## Experience
+
+- **Senior ITIL Specialist**, Allegis Group, Bengaluru · Nov 2021 – Present
+- **Senior Systems Engineer**, Cognizant Technology Solutions, Coimbatore · Feb 2019 – Nov 2021
+- **Systems Engineer**, Cognizant Technology Solutions, Chennai · Dec 2014 – Jan 2019
+- **Senior System Executive**, AllSec Technologies, Chennai · Feb 2013 – Nov 2014
+
+## Recognition
+
+- Top Incident Handler, North America Region (2023 & 2025)
+- Drill Master (2024)
+- ThinkCell Award (2023)
+
+## Certifications
+
+ITIL 4 Foundation, ITIL v3 Foundation, Microsoft Azure Fundamentals (AZ-900), Six Sigma Green
+Belt, Six Sigma Yellow Belt, Problem Management Fundamentals, Change Management Fundamentals,
+Cisco Networking Concepts, Microsoft Power Automate (LinkedIn Learning).
+
+## Tools
+
+ServiceNow, Jira, BMC Remedy, PagerDuty, Datadog, SolarWinds, Azure Service Health, Power BI,
+Microsoft Azure, SharePoint.
+
+## Education
+
+- Master of Science (Information Technology), Kongu Engineering College, 2019
+- Bachelor of Science (Computer Science), St. Joseph’s College, 2009
+
+## Contact
+
+- Email: cyrilkuriakose44@gmail.com
+- Phone / WhatsApp: +91 97897 15715
+- Location: Idukki, Kerala, India
